@@ -2,7 +2,7 @@
 自用移动端去广告规则。常用网站精选。<br><br>
 
 - 规则订阅地址：<br>
-[Github raw](https://raw.githubusercontent.com/jk278/Ad-J/main/Ad-J.txt)、[国内镜像 1](https://raw.gitmirror.com/jk278/Ad-J/main/Ad-J.txt)、~~[国内镜像 2](https://raw.fastgit.org/jk278/Ad-J/main/Ad-J.txt)~~
+[Github raw](https://raw.githubusercontent.com/0xjax/Ad-J/main/Ad-J.txt)、[国内镜像 1](https://raw.gitmirror.com/0xjax/Ad-J/main/Ad-J.txt)、~~[国内镜像 2](https://raw.fastgit.org/0xjax/Ad-J/main/Ad-J.txt)~~
 
 - 其他订阅：<br>
 **[uBlock filters – Ads](https://ublockorigin.github.io/uAssetsCDN/filters/filters.min.txt)**、[EasyList](https://easylist.to/easylist/easylist.txt)、[AdGuard Base filter](https://filters.adtidy.org/extension/ublock/filters/2_without_easylist.txt)、[AdGuard Mobile Ads filter](https://filters.adtidy.org/extension/ublock/filters/11.txt)、[AdGuard Chinese filter](https://filters.adtidy.org/extension/ublock/filters/224.txt)
